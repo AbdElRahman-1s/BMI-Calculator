@@ -1,0 +1,151 @@
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color:#e9edf2;
+}
+
+.container{
+  width: 100%;
+  max-width: 380px;
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0px 5px 10px rgba(0,0,0,0.08);
+}
+
+.bmi-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  width: 100%;
+  max-width: 380px;
+}
+
+.bmi-container::after{
+  position: absolute;
+  content: "";
+  height: 1px;
+  right: 10px;
+  left: 10px;
+  bottom: 10px;
+  background-color: rgb(195, 195, 195);
+}
+
+.input1-div,
+.input2-div{
+  display: flex;
+  align-items: center;
+ padding-left: 25px;
+ margin-top: 3px;
+}
+
+.user-icon{
+  position: relative;
+  margin-right: -20px;
+ 
+}
+.input-cm,
+.input-kg{
+  border: 1px solid #cbd5e1;
+  padding: 8px 12px 8px 26px;
+  border-radius: 6px;
+  outline: none; /*بيلغي البوردر اللي بيظهر لما تيجي تكتب*/
+  font-size: 15px;
+  width: 300px;
+}
+.label-cm,
+.label-kg{
+  padding-left: 20px;
+  font-size: 14px;
+  color: #374151;
+  font-weight: 600;
+}
+
+.inputs-container{
+  margin-bottom: 10px;
+}
+.status-container,
+.bmi-result,
+.button-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.button-container{
+  position: relative;
+}
+.bmi-result{
+  margin-top: 15px;
+  font-weight: bold;
+  color: #374151;
+}
+.button-container::after{
+  position: absolute;
+  content: "";
+  height: 0.5px;
+  right: 10px;
+  left: 10px;
+  bottom: -10px;
+  background-color: rgb(195, 195, 195);
+}
+.calc-button{
+  background-color: rgb(91, 91, 255);
+  color: white;
+  border: none;
+  margin-left: 10px;
+  padding: 7px 125px;
+  cursor: pointer;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: opacity 0.15s ease;
+}
+.calc-button:hover{
+  opacity: 0.9;
+}
+.status-container{
+  position: relative;
+ margin: 30px 20px;
+ height: 14px;
+ border-radius: 12px;
+  justify-content: start;
+}
+
+.under-weight,
+.normal,
+.over-weight,
+.obese{
+  height: 14px;
+  width: 85px;
+}
+.under-weight{
+  background-color: blue;
+  border-top-left-radius: 6px;
+  border-bottom-left-radius: 6px;
+}
+.normal{
+  background-color: rgb(14, 159, 14);
+}
+.over-weight{
+  background-color: yellow;
+}
+.obese{
+  border-bottom-right-radius: 6px;
+  border-top-right-radius: 6px;
+  background-color: red;
+}
+
+.status-text{
+  opacity: 0;
+  font-size: 14px;
+  color: #374151;
+  top: -24px;
+  left: 98px;
+  position: absolute;
+}
+.span-result{
+  color: rgb(7, 155, 7);
+  font-weight: bold;
+}
